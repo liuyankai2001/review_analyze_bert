@@ -1,0 +1,10 @@
+.idea/*
+test/
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+models/*
+!models/.gitkeep
+src/__pycache__/*
+pretrained/*
